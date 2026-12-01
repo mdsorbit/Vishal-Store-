@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "994939068762",
+    "project_id": "jaiswal-grocery-fff33",
+    "storage_bucket": "jaiswal-grocery-fff33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994939068762:android:702646dc751e0c52b65363",
+        "android_client_info": {
+          "package_name": "com.vishalstore.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "994939068762-qhvji90n89nl3ktkpvf1344llgtrkluq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkFEu7nitPiwU5QMXn-DXrhb05eHle4FU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "994939068762-qhvji90n89nl3ktkpvf1344llgtrkluq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
