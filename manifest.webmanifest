@@ -1,0 +1,9 @@
+{
+  "name": "Vishal Store Customer Demo",
+  "short_name": "Vishal Store",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8faf5",
+  "theme_color": "#70a91b",
+  "description": "Single-store grocery shopping customer demo"
+}
